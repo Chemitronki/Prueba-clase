@@ -1,0 +1,185 @@
+{
+ "tl": [
+  {
+   "id": "H1",
+   "text": "Toda una vida, pensó Clover, y no llenaba ni un petate.",
+   "t0": 0.9,
+   "t1": 4.121
+  },
+  {
+   "id": "C1",
+   "text": "Amanece en Selvarium. Clover prepara su petate. Aguja no lo ayuda: se queda sentado en el único taburete bueno, con los brazos cruzados.",
+   "t0": 5.071,
+   "t1": 12.837
+  },
+  {
+   "id": "C2",
+   "text": "Llevas la cuerda de repuesto mal enrollada, gruñe el viejo. Se pudre en un petate húmedo antes de llegar a Citadel.",
+   "t0": 13.217,
+   "t1": 19.356
+  },
+  {
+   "id": "C4",
+   "text": "Dos camisas, un cuchillo, un pedernal y un arco. Apenas ocupan un tercio del petate.",
+   "t0": 19.736,
+   "t1": 24.783
+  },
+  {
+   "id": "C5",
+   "text": "Come igual, dice Aguja. Citadel está a cuatro días de camino.",
+   "t0": 25.163,
+   "t1": 28.721
+  },
+  {
+   "id": "A2",
+   "text": "Cuando llegues, no te fíes de nadie que sonría demasiado rápido. La gente de Citadel sonríe como quien firma un contrato: con la boca, no con las tripas.",
+   "t0": 29.671,
+   "t1": 39.242
+  },
+  {
+   "id": "A3",
+   "text": "Y no dejes que te llamen salvaje más de dos veces sin partirle la nariz a alguien. Dos veces ya es una elección.",
+   "t0": 39.622,
+   "t1": 45.551
+  },
+  {
+   "id": "A4",
+   "text": "¿Y la tercera?, pregunta Clover. La tercera depende de si el capitán está mirando, responde Aguja, con una sonrisa breve como un relámpago.",
+   "t0": 45.931,
+   "t1": 54.398
+  },
+  {
+   "id": "B1",
+   "text": "Bueno, dice Clover. Bueno, repite Aguja.",
+   "t0": 55.348,
+   "t1": 57.78
+  },
+  {
+   "id": "B2",
+   "text": "Y entonces, sin previo aviso, el viejo lo atrae hacia sí en un abrazo torpe y breve, de esos que pesan el doble.",
+   "t0": 58.16,
+   "t1": 64.878
+  },
+  {
+   "id": "B3",
+   "text": "Vuelve de una pieza. Si te matan en tu primera batalla, jamás te lo perdonaré.",
+   "t0": 65.258,
+   "t1": 69.06
+  },
+  {
+   "id": "B4",
+   "text": "Volveré, dice Clover. Eso dicen todos. Yo lo digo en serio.",
+   "t0": 69.44,
+   "t1": 73.402
+  },
+  {
+   "id": "B5",
+   "text": "Aguja le da la espalda. Es la única manera que tiene de que no se le note en la cara lo que siente.",
+   "t0": 73.902,
+   "t1": 78.984
+  },
+  {
+   "id": "B6",
+   "text": "Clover sale sin mirar atrás. Sabe que, si lo hace, algo se le rompería en el pecho.",
+   "t0": 79.484,
+   "t1": 84.533
+  },
+  {
+   "id": "E1",
+   "text": "El sendero hacia Puerto Ceniza cruza una selva que Clover conoce de memoria, pero hoy la niebla la vuelve más antigua y menos suya.",
+   "t0": 85.483,
+   "t1": 92.416
+  },
+  {
+   "id": "E2",
+   "text": "A mitad de camino, el aire cambia. Los pájaros se callan de golpe.",
+   "t0": 92.916,
+   "t1": 96.592
+  },
+  {
+   "id": "E3",
+   "text": "Clover tensa el arco antes incluso de saber contra qué.",
+   "t0": 96.972,
+   "t1": 99.873
+  },
+  {
+   "id": "E4",
+   "text": "De entre los helechos salen tres figuras con el rostro pintado de barro y ceniza: salvajes que roban a quien viaja solo.",
+   "t0": 100.823,
+   "t1": 107.946
+  },
+  {
+   "id": "E5",
+   "text": "El petate, dice el del machete. Y el arco. Y te dejamos seguir andando con las piernas enteras.",
+   "t0": 108.446,
+   "t1": 114.443
+  },
+  {
+   "id": "E6",
+   "text": "Clover no responde con palabras. Dispara.",
+   "t0": 115.143,
+   "t1": 117.948
+  },
+  {
+   "id": "E7",
+   "text": "La flecha atraviesa el machete por la mitad. El arma cae partida entre los pies del salvaje.",
+   "t0": 118.398,
+   "t1": 123.582
+  },
+  {
+   "id": "E8",
+   "text": "La próxima no dará en el machete, dice Clover. Marchaos, y nadie sangra hoy.",
+   "t0": 123.962,
+   "t1": 128.348
+  },
+  {
+   "id": "E9",
+   "text": "Los tres se miran, calculan, y retroceden entre los helechos. Los pájaros vuelven a cantar.",
+   "t0": 128.728,
+   "t1": 134.021
+  },
+  {
+   "id": "K1",
+   "text": "Clover se queda quieto, con las manos firmes como rocas. No sintió miedo, solo una claridad extraña.",
+   "t0": 134.971,
+   "t1": 140.866
+  },
+  {
+   "id": "K2",
+   "text": "Recoge la flecha partida y sigue hacia Puerto Ceniza, donde un capitán de casaca azul lo espera.",
+   "t0": 141.246,
+   "t1": 146.069
+  },
+  {
+   "id": "K3",
+   "text": "No se pregunta por qué, últimamente, sus disparos salen mejor justo cuando más los necesita.",
+   "t0": 146.449,
+   "t1": 151.706
+  },
+  {
+   "id": "K4",
+   "text": "Ya habrá tiempo para esas preguntas. Y las respuestas llegarán mucho antes de lo que él quisiera.",
+   "t0": 152.206,
+   "t1": 157.343
+  },
+  {
+   "id": "Z4",
+   "text": "Argonia. Sangre de Cielo y Fuego.",
+   "t0": 158.293,
+   "t1": 160.118
+  },
+  {
+   "id": "Z5",
+   "text": "Capítulo cuatro. Clover.",
+   "t0": 160.498,
+   "t1": 162.022
+  },
+  {
+   "id": "Z6",
+   "text": "La novela completa está en Amazon. Muy pronto, el capítulo cinco: Carmesí.",
+   "t0": 162.972,
+   "t1": 167.728
+  }
+ ],
+ "total": 172.22786848072562
+}
