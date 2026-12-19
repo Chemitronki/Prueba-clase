@@ -287,7 +287,8 @@ const SceneE: React.FC<{u0: number}> = ({u0}) => {
         <Img src={L('cover.jpg')} style={{position: 'absolute', left: 90, top: 90, width: 900, height: 1350, transform: `scale(${cz})`, boxShadow: '0 0 80px rgba(230,170,70,.45)', border: '3px solid rgba(214,170,84,.8)'}} />
         <div style={{position: 'absolute', left: 0, right: 0, top: 1500, textAlign: 'center'}}>
           <div style={{fontFamily: 'CinzelB', fontSize: 50, color: '#fff', letterSpacing: 4, textShadow: '0 3px 8px #000'}}>NOVELA COMPLETA EN AMAZON</div>
-          <div style={{fontFamily: 'CinzelR', fontSize: 38, color: '#f2cf7a', marginTop: 16, letterSpacing: 3}}>Enlace en la descripción · Sigue la serie</div>
+          <div style={{fontFamily: 'CinzelR', fontSize: 33, color: '#f2cf7a', marginTop: 16, letterSpacing: 1}}>Enlace en la descripción y en el canal</div>
+          <div style={{fontFamily: 'CinzelR', fontSize: 33, color: '#f2cf7a', marginTop: 8, letterSpacing: 2}}>Sigue la serie</div>
           <div style={{fontFamily: 'CinzelR', fontSize: 34, color: '#cfe0ff', marginTop: 28, letterSpacing: 3}}>Próximo capítulo: NEFESTUS</div>
         </div>
       </AbsoluteFill>
